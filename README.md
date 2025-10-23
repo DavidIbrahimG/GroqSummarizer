@@ -29,6 +29,18 @@ details while reducing noise.
 -   🦾 Built with **LangChain classic chains** (`load_summarize_chain`)
     for simplicity and stability.
 
+
+
+
+
+    <img width="1465" height="874" alt="Screenshot 2025-10-23 at 18 47 20" src="https://github.com/user-attachments/assets/cddea81d-eca6-4b97-ae81-8f6bd22353c9" />
+
+
+    <img width="1463" height="872" alt="Screenshot 2025-10-23 at 18 49 47" src="https://github.com/user-attachments/assets/fa79d649-825d-409e-a86c-2d01ebbae655" />
+
+    
+
+
 ------------------------------------------------------------------------
 
 ## 🏗 Tech Stack
